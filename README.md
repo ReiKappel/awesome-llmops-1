@@ -51,7 +51,6 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Helm](https://crfm.stanford.edu/helm/latest/)** – Stanford’s framework for evaluating LLMs across tasks.
 - **[LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness)** – Test harness for LLM evaluation.
 - **[TruLens](https://github.com/truera/trulens)** – LLM observability and feedback tracking.
-
 - **[ShardEval](https://github.com/aniketatgithub/shardeval)** – Shards eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate.
 ## Serving & Inference
 
