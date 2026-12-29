@@ -100,6 +100,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Tooling Ecosystem
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway with OpenAI and Anthropic-compatible endpoints, provider key pools, routing and failover, rate limits, usage tracking, and prepaid customer billing.
 - **[Weights & Biases](https://wandb.ai/)** – Track and visualize model training and performance.
 - **[MLflow](https://mlflow.org/)** – Platform for managing the ML lifecycle.
 - **[PromptLayer](https://github.com/promptlayer/promptlayer-python)** – Middleware for logging and versioning prompt inputs and outputs.
