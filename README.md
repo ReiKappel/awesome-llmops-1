@@ -1,13 +1,24 @@
-# Awesome LLMOps [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome LLMOps
 
-[![DOI](https://zenodo.org/badge/1010316756.svg)](https://doi.org/10.5281/zenodo.19680500) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010316756.svg)](https://doi.org/10.5281/zenodo.19680500)
+
+## Table of Contents
+
+- [Overview & Learning](#overview-learning)
+- [Model Training & Fine-Tuning](#model-training-fine-tuning)
+- [Evaluation & Benchmarking](#evaluation-benchmarking)
+- [Serving & Inference](#serving-inference)
+- [Monitoring & Observability](#monitoring-observability)
+- [Prompt Engineering & Management](#prompt-engineering-management)
+- [Data Management](#data-management)
+- [Security & Safety](#security-safety)
+- [Platforms & Frameworks](#platforms-frameworks)
+- [Tooling Ecosystem](#tooling-ecosystem)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
@@ -16,20 +27,6 @@
 LLMOps is the emerging practice of managing the lifecycle of large language models, including fine-tuning, deployment, monitoring, evaluation, versioning, and observability — similar to MLOps but optimized for LLMs and generative AI systems.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Overview & Learning](#overview--learning)
-- [Model Training & Fine-Tuning](#model-training--fine-tuning)
-- [Evaluation & Benchmarking](#evaluation--benchmarking)
-- [Serving & Inference](#serving--inference)
-- [Monitoring & Observability](#monitoring--observability)
-- [Prompt Engineering & Management](#prompt-engineering--management)
-- [Data Management](#data-management)
-- [Security & Safety](#security--safety)
-- [Platforms & Frameworks](#platforms--frameworks)
-- [Tooling Ecosystem](#tooling-ecosystem)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Overview & Learning
 
@@ -52,6 +49,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness)** – Test harness for LLM evaluation.
 - **[TruLens](https://github.com/truera/trulens)** – LLM observability and feedback tracking.
 - **[ShardEval](https://github.com/aniketatgithub/shardeval)** – Shards eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate.
+
 ## Serving & Inference
 
 - **[vLLM](https://github.com/vllm-project/vllm)** – Fast and memory-efficient inference for LLMs with continuous batching.
@@ -108,7 +106,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[OpenLLM](https://github.com/bentoml/OpenLLM)** – Open-source platform to deploy and manage LLMs in production.
 - **[Kaeso](https://github.com/logicplanes/kaeso)** – Self-hosted model gateway with request routing, spend limits, and OpenTelemetry trace export.
 -  **[SeasAGI](https://github.com/SeasX/SeasAGI)** – Open-source local LLM gateway that unifies multiple model provider channels behind a single endpoint, with smart routing, session stickiness, cost optimization, observability, and team governance; API keys stay on the local machine.
-  
+
 ## Related Awesome Lists
 
 - **[Awesome Prompt Engineering](https://github.com/brandonhimpfen/awesome-prompt-engineering)**
@@ -124,4 +122,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
