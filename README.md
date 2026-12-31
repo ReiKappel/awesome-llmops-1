@@ -49,6 +49,9 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) – Test harness for LLM evaluation.
 - [TruLens](https://github.com/truera/trulens) – LLM observability and feedback tracking.
 - [ShardEval](https://github.com/aniketatgithub/shardeval) – Shards eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate.
+- [Evalkeeper](https://github.com/seanhudson/evalkeeper) – TypeScript evaluation harness for testing AI features against human-confirmed answer keys, comparing models on accuracy, must-pass checks, latency, and cost, and monitoring model performance drift.
+- [Rook](https://github.com/LambdaTest/rook) – CLI for testing AI agents with generated functional and adversarial scenarios, live execution, and evidence-based evaluation of tool calls, outputs, and side effects.
+- [AnonArk Promptfoo Deadline Checker](https://anonark.com/article-media/promptfoo-deadline) – Browser-based utility for comparing graded Promptfoo JSON exports by on-time pass rates and generation tokens per on-time passing case, using configurable latency deadlines.
 
 ## Serving & Inference
 
